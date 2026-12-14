@@ -91,6 +91,9 @@ function getFieldDefinition(
     }
   }
   if (model.fields.some((it) => it.relationFromFields?.includes(field.name))) {
+    if (field.type === 'Int') {
+      return `${field.name}: faker.number.int({ max: ${MAX_INT} })`;
+    }
     return `${field.name}: ${
       field.type === 'String' ? 'faker.string.uuid()' : 'faker.number.int()'
     }`;
@@ -126,7 +129,7 @@ function getFieldDefinition(
     if (field.name === 'age') {
       return `${field.name}: faker.number.int({min: 0, max: 99})`;
     }
-    return `${field.name}: faker.number.int()`;
+    return `${field.name}: faker.number.int({ max: ${MAX_INT} })`;
   }
   if (field.type === 'BigInt') {
     if (field.isList) {

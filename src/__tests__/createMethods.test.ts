@@ -66,3 +66,17 @@ test('createMethods with custom clientImportPath', async () => {
     ),
   ).toMatchSnapshot();
 });
+
+test.each([
+  ['fakeUser', 'int'],
+  ['fakeUserComplete', 'int'],
+  ['fakeUser2RelationComplete', 'user2Id'],
+])('createMethods bounds %s.%s to a Prisma Int', async (method, field) => {
+  const { datamodel } = await getSampleDMMF();
+  const generated = await createMethods(datamodel);
+  const body = generated
+    .split(`export function ${method}() {`)[1]
+    ?.split('\n}')[0];
+
+  expect(body).toContain(`${field}: faker.number.int({ max: 2147483647 }),`);
+});

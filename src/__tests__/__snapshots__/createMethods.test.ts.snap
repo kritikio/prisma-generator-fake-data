@@ -19,7 +19,7 @@ export function fakeUser() {
     nullableString: null,
     boolean: faker.datatype.boolean(),
     nullableBoolean: null,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     nullableInt: null,
     bigInt: BigInt(faker.number.int()),
     nullableBigInt: null,
@@ -57,7 +57,7 @@ export function fakeUserComplete() {
     boolean: faker.datatype.boolean(),
     booleanWithDefault: true,
     nullableBoolean: null,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     intWithDefault: 1,
     nullableInt: null,
     bigInt: BigInt(faker.number.int()),
@@ -104,7 +104,7 @@ export function fakeUserRelationComplete() {
 export function fakeUser2RelationComplete() {
   return {
     id: faker.string.uuid(),
-    user2Id: faker.number.int(),
+    user2Id: faker.number.int({ max: 2147483647 }),
   };
 }
 "
@@ -129,7 +129,7 @@ export function fakeUser() {
     nullableString: null,
     boolean: faker.datatype.boolean(),
     nullableBoolean: null,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     nullableInt: null,
     bigInt: BigInt(faker.number.int()),
     nullableBigInt: null,
@@ -167,7 +167,7 @@ export function fakeUserComplete() {
     boolean: faker.datatype.boolean(),
     booleanWithDefault: true,
     nullableBoolean: null,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     intWithDefault: 1,
     nullableInt: null,
     bigInt: BigInt(faker.number.int()),
@@ -214,7 +214,7 @@ export function fakeUserRelationComplete() {
 export function fakeUser2RelationComplete() {
   return {
     id: faker.string.uuid(),
-    user2Id: faker.number.int(),
+    user2Id: faker.number.int({ max: 2147483647 }),
   };
 }
 "
@@ -239,7 +239,7 @@ export function fakeUser() {
     nullableString: null,
     boolean: faker.datatype.boolean(),
     nullableBoolean: null,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     nullableInt: null,
     bigInt: BigInt(faker.number.int()),
     nullableBigInt: null,
@@ -277,7 +277,7 @@ export function fakeUserComplete() {
     boolean: faker.datatype.boolean(),
     booleanWithDefault: true,
     nullableBoolean: null,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     intWithDefault: 1,
     nullableInt: null,
     bigInt: BigInt(faker.number.int()),
@@ -324,7 +324,7 @@ export function fakeUserRelationComplete() {
 export function fakeUser2RelationComplete() {
   return {
     id: faker.string.uuid(),
-    user2Id: faker.number.int(),
+    user2Id: faker.number.int({ max: 2147483647 }),
   };
 }
 "
@@ -349,7 +349,7 @@ export function fakeUser() {
     nullableString: undefined,
     boolean: faker.datatype.boolean(),
     nullableBoolean: undefined,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     nullableInt: undefined,
     bigInt: BigInt(faker.number.int()),
     nullableBigInt: undefined,
@@ -387,7 +387,7 @@ export function fakeUserComplete() {
     boolean: faker.datatype.boolean(),
     booleanWithDefault: true,
     nullableBoolean: undefined,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     intWithDefault: 1,
     nullableInt: undefined,
     bigInt: BigInt(faker.number.int()),
@@ -434,7 +434,7 @@ export function fakeUserRelationComplete() {
 export function fakeUser2RelationComplete() {
   return {
     id: faker.string.uuid(),
-    user2Id: faker.number.int(),
+    user2Id: faker.number.int({ max: 2147483647 }),
   };
 }
 "
@@ -459,7 +459,7 @@ export function fakeUser() {
     nullableString: undefined,
     boolean: faker.datatype.boolean(),
     nullableBoolean: undefined,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     nullableInt: undefined,
     bigInt: BigInt(faker.number.int()),
     nullableBigInt: undefined,
@@ -497,7 +497,7 @@ export function fakeUserComplete() {
     boolean: faker.datatype.boolean(),
     booleanWithDefault: true,
     nullableBoolean: undefined,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     intWithDefault: 1,
     nullableInt: undefined,
     bigInt: BigInt(faker.number.int()),
@@ -544,7 +544,7 @@ export function fakeUserRelationComplete() {
 export function fakeUser2RelationComplete() {
   return {
     id: faker.string.uuid(),
-    user2Id: faker.number.int(),
+    user2Id: faker.number.int({ max: 2147483647 }),
   };
 }
 "
@@ -569,7 +569,7 @@ export function fakeUser() {
     nullableString: undefined,
     boolean: faker.datatype.boolean(),
     nullableBoolean: undefined,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     nullableInt: undefined,
     bigInt: BigInt(faker.number.int()),
     nullableBigInt: undefined,
@@ -607,7 +607,7 @@ export function fakeUserComplete() {
     boolean: faker.datatype.boolean(),
     booleanWithDefault: true,
     nullableBoolean: undefined,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     intWithDefault: 1,
     nullableInt: undefined,
     bigInt: BigInt(faker.number.int()),
@@ -654,7 +654,7 @@ export function fakeUserRelationComplete() {
 export function fakeUser2RelationComplete() {
   return {
     id: faker.string.uuid(),
-    user2Id: faker.number.int(),
+    user2Id: faker.number.int({ max: 2147483647 }),
   };
 }
 "
@@ -679,7 +679,7 @@ export function fakeUser() {
     nullableString: undefined,
     boolean: faker.datatype.boolean(),
     nullableBoolean: undefined,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     nullableInt: undefined,
     bigInt: BigInt(faker.number.int()),
     nullableBigInt: undefined,
@@ -717,7 +717,7 @@ export function fakeUserComplete() {
     boolean: faker.datatype.boolean(),
     booleanWithDefault: true,
     nullableBoolean: undefined,
-    int: faker.number.int(),
+    int: faker.number.int({ max: 2147483647 }),
     intWithDefault: 1,
     nullableInt: undefined,
     bigInt: BigInt(faker.number.int()),
@@ -764,7 +764,7 @@ export function fakeUserRelationComplete() {
 export function fakeUser2RelationComplete() {
   return {
     id: faker.string.uuid(),
-    user2Id: faker.number.int(),
+    user2Id: faker.number.int({ max: 2147483647 }),
   };
 }
 "

@@ -4,6 +4,16 @@ import { logger } from '@prisma/internals';
 
 const MAX_INT = 2147483647;
 
+// dbgenerated(...) is a database expression, not a literal value: the DMMF
+// default is an object, so it must not be stringified into "[object Object]".
+function isDbGeneratedDefault(value: unknown): boolean {
+  return (
+    typeof value === 'object' &&
+    value !== null &&
+    (value as { name?: string }).name === 'dbgenerated'
+  );
+}
+
 function getFieldDefinition(
   models: DMMF.Datamodel['models'],
   model: DMMF.Datamodel['models'][number],
@@ -32,7 +42,7 @@ function getFieldDefinition(
         : `faker.number.int({ max: ${MAX_INT} })`
     }`;
   }
-  if (field.hasDefaultValue) {
+  if (field.hasDefaultValue && !isDbGeneratedDefault(field.default)) {
     if (field.isList && field.kind === 'enum') {
       const enumName = field.type;
       const enumValues = enums.find((it) => it.name === enumName)?.values || [];

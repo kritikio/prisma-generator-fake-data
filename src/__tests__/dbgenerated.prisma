@@ -1,0 +1,12 @@
+datasource db {
+  provider = "postgresql"
+}
+
+model Example {
+  id                 Int     @id @default(autoincrement())
+  someId             Int     @default(dbgenerated("(current_setting('app.clinic_id'::text)::integer)"))
+  someString         String  @default(dbgenerated("gen_random_uuid()::text"))
+  someNullable       Int?    @default(dbgenerated("42"))
+  ///FAKE:faker.number.int({ min: 1, max: 9 })
+  someWithFake       Int     @default(dbgenerated("42"))
+}
